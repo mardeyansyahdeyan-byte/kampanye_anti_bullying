@@ -1,17 +1,17 @@
 :root {
-  --bg: #f8fafc;
+  --bg: #EBEFEE;
   --surface: #ffffff;
-  --surface-alt: #f1f5f9;
-  --text: #1e293b;
-  --text-muted: #475569;
-  --primary: #0f766e;
-  --primary-dark: #115e59;
-  --primary-soft: #ccfbf1;
-  --accent: #f59e0b;
-  --accent-soft: #fef3c7;
-  --border: #e2e8f0;
+  --surface-alt: #f3ece4;
+  --text: #4A413C;
+  --text-muted: #6e625b;
+  --primary: #BB6C43;
+  --primary-dark: #4A413C;
+  --primary-soft: #f2e4d8;
+  --accent: #C8906D;
+  --accent-soft: #f5ebe1;
+  --border: #d9cfc4;
   --radius: 12px;
-  --shadow: 0 4px 16px rgba(15, 23, 42, 0.06);
+  --shadow: 0 4px 16px rgba(74, 65, 60, 0.08);
   --max-width: 1040px;
 }
 
@@ -166,7 +166,7 @@ main {
 
 /* Hero */
 .hero {
-  background: linear-gradient(135deg, #0f766e 0%, #115e59 100%);
+  background: linear-gradient(135deg, #4A413C 0%, #6b584d 55%, #BB6C43 100%);
   color: #ffffff;
   padding: 72px 0;
 }
@@ -201,7 +201,7 @@ main {
 .hero p {
   margin: 0 0 28px;
   font-size: 1.08rem;
-  color: #e2f5f3;
+  color: #EBEFEE;
 }
 
 .btn-group {
@@ -228,12 +228,13 @@ main {
 }
 
 .btn-primary {
-  background-color: var(--accent);
-  color: #1e293b;
+  background-color: #CCB499;
+  color: #4A413C;
 }
 
 .btn-primary:hover {
-  background-color: #fbbf24;
+  background-color: #C8906D;
+  color: #ffffff;
 }
 
 .btn-outline {
@@ -325,7 +326,15 @@ main {
 
 .card-accent {
   background: var(--accent-soft);
-  border-color: #fde68a;
+  border-color: #CCB499;
+}
+
+.team-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
 }
 
 /* Lists inside cards */
